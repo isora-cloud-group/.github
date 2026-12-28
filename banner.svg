@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="880" height="180">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  
+  <path d="M14 1 H866 A13 13 0 0 1 879 14 V166 A13 13 0 0 1 866 179 H14 A13 13 0 0 1 1 166 V14 A13 13 0 0 1 14 1 Z" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <path d="M0 60 H880 M0 120 H880 M220 0 V180 M440 0 V180 M660 0 V180" stroke="#1E293B" stroke-width="1" opacity="0.45" fill="none" />
+
+  
+  <g transform="translate(64, 50)">
+    <path d="M18 1 H62 A17 17 0 0 1 79 18 V62 A17 17 0 0 1 62 79 H18 A17 17 0 0 1 1 62 V18 A17 17 0 0 1 18 1 Z" fill="#0F172A" stroke="#334155" stroke-width="2" />
+    <path d="M24 22 H56 A4 4 0 0 1 56 30 H24 A4 4 0 0 1 24 22 Z
+             M24 36 H38 A4 4 0 0 1 38 44 H24 A4 4 0 0 1 24 36 Z
+             M24 50 H56 A4 4 0 0 1 56 58 H24 A4 4 0 0 1 24 50 Z" fill="#FFFFFF" />
+    <path d="M54 34.5 A5.5 5.5 0 1 1 53.99 34.5 Z" fill="#0284C7" />
+  </g>
+
+  
+  <text x="172" y="84" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.5">Isora Cloud Group</text>
+  <text x="172" y="114" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400">Open-source tools, utilities, and architectures for infrastructure and systems administration</text>
+
+  
+  <path d="M140 177 H740 V180 H140 Z" fill="url(#accent)" />
+</svg>
